@@ -1,0 +1,20 @@
+{
+  "name": "bourbaki_introspection",
+  "package": "bourbaki.introspection",
+  "version": "1.0.0",
+  "title": "مكتبة bourbaki_introspection — مكتبة bourbaki للغة APL للغة APL",
+  "description": "مكتبة bourbaki للغة APL. كلمات عربية للغة APL تلف حزمة bourbaki.",
+  "entry": "bourbaki_introspection_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bourbaki.introspection"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bourbaki_introspection"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bourbaki_introspection"
+}
